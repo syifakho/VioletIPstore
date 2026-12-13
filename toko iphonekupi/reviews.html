@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews | VIOLET Apple Store</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #0A0710;
+      color: white;
+    }
+
+    .heading {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .review-card {
+      background: linear-gradient(145deg, #1C1427, #100C17);
+      border: 1px solid #39264B;
+      transition: 0.3s;
+    }
+
+    .review-card:hover {
+      transform: translateY(-6px);
+      border-color: #A855F7;
+    }
+
+    /* ELEGANT PURPLE BACKGROUND */
+    .review-hero {
+      background: linear-gradient(
+        135deg,
+        #100B1A 0%,
+        #241637 45%,
+        #3f2a55 75%,
+        #72578b 100%
+      );
+      border-bottom: 1px solid rgba(192, 132, 252, 0.15);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="bg-[#0A0710]/90 border-b border-purple-300/20 sticky top-0 z-50 backdrop-blur-xl">
+
+    <nav class="max-w-7xl mx-auto px-6 py-5 flex flex-wrap justify-between items-center gap-4">
+
+      <a href="index.html" class="text-2xl font-extrabold text-white">
+         VIOLET<span class="text-purple-400">.</span>
+      </a>
+
+      <div class="flex flex-wrap justify-center gap-5 text-sm text-gray-300">
+        <a href="index.html" class="hover:text-purple-300">Home</a>
+        <a href="products.html" class="hover:text-purple-300">Products</a>
+        <a href="features.html" class="hover:text-purple-300">Features</a>
+        <a href="reviews.html" class="text-purple-300">Reviews</a>
+        <a href="about.html" class="hover:text-purple-300">About</a>
+        <a href="contact.html" class="hover:text-purple-300">Contact</a>
+      </div>
+
+      <a href="products.html"
+        class="px-6 py-3 rounded-full text-sm font-semibold bg-gradient-to-r from-purple-300 to-purple-500 text-black hover:brightness-110 transition">
+        Shop Now <span class="text-white text-lg ml-1">↗</span>
+      </a>
+
+    </nav>
+  </header>
+
+  <!-- HEADER / ELEGANT PURPLE BACKGROUND -->
+  <section class="review-hero text-center px-6 py-28">
+
+    <p class="text-purple-200 text-sm tracking-[5px] uppercase mb-5">
+      ✦ Customer Experience ✦
+    </p>
+
+    <h1 class="heading text-4xl md:text-7xl mb-6">
+      What They <span class="text-purple-300 italic">Say.</span>
+    </h1>
+
+    <p class="text-purple-100/75 max-w-xl mx-auto leading-8">
+      Kepuasan pelanggan adalah prioritas kami.
+      Simak pengalaman mereka berbelanja di VIOLET Apple Store.
+    </p>
+
+    <div class="mt-8 text-yellow-300 text-2xl">
+      ★★★★★
+    </div>
+
+    <p class="text-purple-100/70 text-sm mt-2">
+      Pengalaman belanja yang nyaman dan terpercaya
+    </p>
+
+  </section>
+
+  <!-- REVIEW CARDS -->
+  <section class="max-w-7xl mx-auto px-6 py-24">
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- REVIEW 1 -->
+      <div class="review-card rounded-2xl p-7">
+        <div class="text-yellow-400 text-lg mb-5">★★★★★</div>
+
+        <p class="text-gray-300 leading-7 mb-7">
+          "Pelayanannya ramah banget. Produk yang ditawarkan juga
+          berkualitas dan sesuai dengan deskripsi."
+        </p>
+
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-purple-800 flex items-center justify-center font-bold">
+            A
+          </div>
+          <div>
+            <h3 class="font-bold">Alya Putri</h3>
+            <p class="text-gray-500 text-xs">Customer VIOLET</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- REVIEW 2 -->
+      <div class="review-card rounded-2xl p-7">
+        <div class="text-yellow-400 text-lg mb-5">★★★★★</div>
+
+        <p class="text-gray-300 leading-7 mb-7">
+          "Suka banget sama koleksi produknya. Tampilannya elegan
+          dan proses pembeliannya juga mudah."
+        </p>
+
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-purple-800 flex items-center justify-center font-bold">
+            N
+          </div>
+          <div>
+            <h3 class="font-bold">Nadia Safira</h3>
+            <p class="text-gray-500 text-xs">Customer VIOLET</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- REVIEW 3 -->
+      <div class="review-card rounded-2xl p-7">
+        <div class="text-yellow-400 text-lg mb-5">★★★★★</div>
+
+        <p class="text-gray-300 leading-7 mb-7">
+          "Website-nya gampang digunakan dan informasinya jelas.
+          Jadi lebih mudah memilih produk yang dibutuhkan."
+        </p>
+
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-purple-800 flex items-center justify-center font-bold">
+            R
+          </div>
+          <div>
+            <h3 class="font-bold">Raka Pratama</h3>
+            <p class="text-gray-500 text-xs">Customer VIOLET</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- REVIEW 4 -->
+      <div class="review-card rounded-2xl p-7">
+        <div class="text-yellow-400 text-lg mb-5">★★★★★</div>
+
+        <p class="text-gray-300 leading-7 mb-7">
+          "Desain tokonya keren dan modern. Pilihan produknya juga
+          lengkap, cocok buat yang mencari perangkat Apple."
+        </p>
+
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-purple-800 flex items-center justify-center font-bold">
+            S
+          </div>
+          <div>
+            <h3 class="font-bold">Sarah Amelia</h3>
+            <p class="text-gray-500 text-xs">Customer VIOLET</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- REVIEW 5 -->
+      <div class="review-card rounded-2xl p-7">
+        <div class="text-yellow-400 text-lg mb-5">★★★★★</div>
+
+        <p class="text-gray-300 leading-7 mb-7">
+          "Informasi spesifikasi produk mudah dipahami.
+          Pengalaman menjelajahi websitenya juga menyenangkan."
+        </p>
+
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-purple-800 flex items-center justify-center font-bold">
+            D
+          </div>
+          <div>
+            <h3 class="font-bold">Dimas Arya</h3>
+            <p class="text-gray-500 text-xs">Customer VIOLET</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- REVIEW 6 -->
+      <div class="review-card rounded-2xl p-7">
+        <div class="text-yellow-400 text-lg mb-5">★★★★★</div>
+
+        <p class="text-gray-300 leading-7 mb-7">
+          "Tampilan website-nya menarik, warna ungunya elegan,
+          dan navigasinya mudah digunakan."
+        </p>
+
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-purple-800 flex items-center justify-center font-bold">
+            M
+          </div>
+          <div>
+            <h3 class="font-bold">Mira Anindya</h3>
+            <p class="text-gray-500 text-xs">Customer VIOLET</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#08060D] border-t border-purple-300/20 pt-14 pb-8 px-6">
+
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <!-- BRAND -->
+      <div>
+        <h2 class="text-2xl font-extrabold text-white">
+           VIOLET<span class="text-purple-400">.</span>
+        </h2>
+
+        <p class="text-gray-400 text-sm leading-7 mt-4 max-w-xs">
+          Premium Apple Store — Beyond Ordinary.
+          Discover innovation and elegance in every device.
+        </p>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div>
+        <h3 class="text-white font-bold text-lg mb-5">
+          Quick Links
+        </h3>
+
+        <div class="flex flex-col gap-3 text-sm text-gray-400">
+          <a href="index.html" class="hover:text-purple-300 transition">Home</a>
+          <a href="products.html" class="hover:text-purple-300 transition">Products</a>
+          <a href="features.html" class="hover:text-purple-300 transition">Features</a>
+          <a href="reviews.html" class="hover:text-purple-300 transition">Reviews</a>
+          <a href="about.html" class="hover:text-purple-300 transition">About</a>
+          <a href="contact.html" class="hover:text-purple-300 transition">Contact</a>
+        </div>
+      </div>
+
+      <!-- CONTACT -->
+      <div>
+        <h3 class="text-white font-bold text-lg mb-5">
+          Contact Us
+        </h3>
+
+        <div class="flex flex-col gap-4 text-sm text-gray-400">
+
+          <p>
+            <span class="text-purple-400">✉</span>
+            violetapplestore@example.com
+          </p>
+
+          <p>
+            <span class="text-purple-400">☎</span>
+            +62 812-0000-0000
+          </p>
+
+          <p>
+            <span class="text-purple-400">⌖</span>
+            Indonesia
+          </p>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="max-w-7xl mx-auto border-t border-purple-300/10 mt-12 pt-6 text-center">
+
+      <p class="text-gray-600 text-xs">
+        © 2026 VIOLET. All Rights Reserved.
+      </p>
+
+      <p class="text-gray-700 text-xs mt-2">
+        Designed with elegance by VIOLET.
+      </p>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>

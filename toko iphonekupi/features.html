@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIOLET | Features</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['DM Sans', 'sans-serif'],
+            elegant: ['Playfair Display', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background: #090711;
+      color: white;
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .feature-card {
+      transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-7px);
+      border-color: #C084FC;
+      box-shadow: 0 10px 30px #9333ea35;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="bg-[#0A0710]/90 border-b border-purple-300/20 sticky top-0 z-50 backdrop-blur-xl">
+
+    <nav class="max-w-7xl mx-auto px-6 py-5 flex flex-wrap justify-between items-center gap-4">
+
+      <a href="index.html" class="text-2xl font-extrabold text-white">
+         VIOLET<span class="text-purple-400">.</span>
+      </a>
+
+      <div class="flex flex-wrap justify-center gap-5 text-sm text-gray-300">
+        <a href="index.html" class="hover:text-purple-300">Home</a>
+        <a href="products.html" class="hover:text-purple-300">Products</a>
+        <a href="features.html" class="text-purple-300">Features</a>
+        <a href="reviews.html" class="hover:text-purple-300">Reviews</a>
+        <a href="about.html" class="hover:text-purple-300">About</a>
+        <a href="contact.html" class="hover:text-purple-300">Contact</a>
+      </div>
+
+      <a href="products.html"
+        class="px-6 py-3 rounded-full text-sm font-semibold bg-gradient-to-r from-purple-300 to-purple-500 text-black hover:brightness-110 transition">
+        Shop Now <span class="text-white text-lg ml-1">↗</span>
+      </a>
+
+    </nav>
+  </header>
+
+  <!-- FEATURES HERO -->
+  <section class="bg-gradient-to-br from-[#10091A] via-[#321B48] to-[#70449A] py-24 px-6 text-center">
+
+    <p class="text-purple-300 text-xs tracking-[5px] font-bold">
+      ✧ DISCOVER THE DIFFERENCE ✧
+    </p>
+
+    <h1 class="section-title text-5xl md:text-7xl mt-5">
+      Explore Our <span class="text-purple-300">Features.</span>
+    </h1>
+
+    <p class="text-gray-300 text-sm leading-7 max-w-xl mx-auto mt-6">
+      Discover advanced technology, elegant design, and innovative features that make Apple devices special.
+    </p>
+
+  </section>
+
+  <!-- FEATURES CONTENT -->
+  <section class="bg-[#090711] px-6 py-24 md:px-16">
+
+    <div class="text-center mb-16">
+
+      <p class="text-purple-400 text-sm tracking-[5px] font-semibold">
+        PREMIUM TECHNOLOGY
+      </p>
+
+      <h2 class="section-title text-4xl md:text-6xl font-bold mt-4">
+        Designed For <span class="text-purple-500">Excellence</span>
+      </h2>
+
+      <p class="text-gray-400 text-sm mt-5 max-w-xl mx-auto">
+        Berbagai fitur unggulan untuk mendukung aktivitas digital sehari-hari.
+      </p>
+
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+
+      <!-- CAMERA -->
+      <div class="feature-card bg-[#171123] border border-[#38244E] rounded-2xl p-7">
+
+        <div class="w-14 h-14 bg-purple-600/20 rounded-xl flex items-center justify-center mb-6">
+          <i data-lucide="camera" class="text-purple-400 w-7 h-7"></i>
+        </div>
+
+        <h3 class="font-semibold text-lg mb-3">Advanced Camera</h3>
+
+        <p class="text-gray-400 text-sm leading-6">
+          Kamera canggih untuk menghasilkan foto dan video yang jernih dengan detail yang mengesankan.
+        </p>
+
+      </div>
+
+      <!-- FACE ID -->
+      <div class="feature-card bg-[#171123] border border-[#38244E] rounded-2xl p-7">
+
+        <div class="w-14 h-14 bg-purple-600/20 rounded-xl flex items-center justify-center mb-6">
+          <i data-lucide="scan-face" class="text-purple-400 w-7 h-7"></i>
+        </div>
+
+        <h3 class="font-semibold text-lg mb-3">Face ID</h3>
+
+        <p class="text-gray-400 text-sm leading-6">
+          Teknologi pengenalan wajah untuk membuka perangkat dengan cepat, praktis, dan aman.
+        </p>
+
+      </div>
+
+      <!-- CHIP -->
+      <div class="feature-card bg-[#171123] border border-[#38244E] rounded-2xl p-7">
+
+        <div class="w-14 h-14 bg-purple-600/20 rounded-xl flex items-center justify-center mb-6">
+          <i data-lucide="cpu" class="text-purple-400 w-7 h-7"></i>
+        </div>
+
+        <h3 class="font-semibold text-lg mb-3">Powerful Chip</h3>
+
+        <p class="text-gray-400 text-sm leading-6">
+          Performa prosesor cepat untuk menjalankan berbagai aplikasi dan aktivitas multitasking.
+        </p>
+
+      </div>
+
+      <!-- DISPLAY -->
+      <div class="feature-card bg-[#171123] border border-[#38244E] rounded-2xl p-7">
+
+        <div class="w-14 h-14 bg-purple-600/20 rounded-xl flex items-center justify-center mb-6">
+          <i data-lucide="monitor-smartphone" class="text-purple-400 w-7 h-7"></i>
+        </div>
+
+        <h3 class="font-semibold text-lg mb-3">Retina Display</h3>
+
+        <p class="text-gray-400 text-sm leading-6">
+          Tampilan layar tajam dengan warna yang indah, detail, dan nyaman dilihat.
+        </p>
+
+      </div>
+
+      <!-- BATTERY -->
+      <div class="feature-card bg-[#171123] border border-[#38244E] rounded-2xl p-7">
+
+        <div class="w-14 h-14 bg-purple-600/20 rounded-xl flex items-center justify-center mb-6">
+          <i data-lucide="battery-charging" class="text-purple-400 w-7 h-7"></i>
+        </div>
+
+        <h3 class="font-semibold text-lg mb-3">Battery Life</h3>
+
+        <p class="text-gray-400 text-sm leading-6">
+          Pengelolaan baterai yang efisien untuk mendukung aktivitas sehari-hari.
+        </p>
+
+      </div>
+
+      <!-- SECURITY -->
+      <div class="feature-card bg-[#171123] border border-[#38244E] rounded-2xl p-7">
+
+        <div class="w-14 h-14 bg-purple-600/20 rounded-xl flex items-center justify-center mb-6">
+          <i data-lucide="shield-check" class="text-purple-400 w-7 h-7"></i>
+        </div>
+
+        <h3 class="font-semibold text-lg mb-3">Security</h3>
+
+        <p class="text-gray-400 text-sm leading-6">
+          Sistem keamanan untuk membantu menjaga privasi dan data pribadi pengguna.
+        </p>
+
+      </div>
+
+      <!-- CONNECTIVITY -->
+      <div class="feature-card bg-[#171123] border border-[#38244E] rounded-2xl p-7">
+
+        <div class="w-14 h-14 bg-purple-600/20 rounded-xl flex items-center justify-center mb-6">
+          <i data-lucide="wifi" class="text-purple-400 w-7 h-7"></i>
+        </div>
+
+        <h3 class="font-semibold text-lg mb-3">Connectivity</h3>
+
+        <p class="text-gray-400 text-sm leading-6">
+          Konektivitas modern untuk memudahkan komunikasi dan aktivitas online.
+        </p>
+
+      </div>
+
+      <!-- DESIGN -->
+      <div class="feature-card bg-[#171123] border border-[#38244E] rounded-2xl p-7">
+
+        <div class="w-14 h-14 bg-purple-600/20 rounded-xl flex items-center justify-center mb-6">
+          <i data-lucide="gem" class="text-purple-400 w-7 h-7"></i>
+        </div>
+
+        <h3 class="font-semibold text-lg mb-3">Premium Design</h3>
+
+        <p class="text-gray-400 text-sm leading-6">
+          Desain modern dan elegan dengan tampilan yang nyaman digunakan.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- HIGHLIGHT -->
+  <section class="bg-gradient-to-r from-[#241334] via-[#7045A1] to-[#321C49] py-16 px-6 text-center">
+
+    <p class="text-purple-200 text-xs tracking-[5px]">
+      ✧ TECHNOLOGY MEETS ELEGANCE ✧
+    </p>
+
+    <h2 class="section-title text-3xl md:text-5xl mt-5">
+      Innovation In Every Detail.
+    </h2>
+
+    <a href="products.html"
+      class="inline-block mt-8 px-8 py-4 rounded-full bg-white text-[#321C49] font-bold text-sm hover:bg-purple-100 transition">
+      Explore Products <span class="text-[#321C49] text-lg ml-1">↗</span>
+    </a>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#08060D] border-t border-purple-300/20 pt-14 pb-8 px-6">
+
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <!-- BRAND -->
+      <div>
+        <h2 class="text-2xl font-extrabold text-white">
+           VIOLET<span class="text-purple-400">.</span>
+        </h2>
+
+        <p class="text-gray-400 text-sm leading-7 mt-4 max-w-xs">
+          Premium Apple Store — Beyond Ordinary.
+          Discover innovation and elegance in every device.
+        </p>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div>
+        <h3 class="text-white font-bold text-lg mb-5">
+          Quick Links
+        </h3>
+
+        <div class="flex flex-col gap-3 text-sm text-gray-400">
+          <a href="index.html" class="hover:text-purple-300 transition">Home</a>
+          <a href="products.html" class="hover:text-purple-300 transition">Products</a>
+          <a href="features.html" class="hover:text-purple-300 transition">Features</a>
+          <a href="reviews.html" class="hover:text-purple-300 transition">Reviews</a>
+          <a href="about.html" class="hover:text-purple-300 transition">About</a>
+          <a href="contact.html" class="hover:text-purple-300 transition">Contact</a>
+        </div>
+      </div>
+
+      <!-- CONTACT -->
+      <div>
+        <h3 class="text-white font-bold text-lg mb-5">
+          Contact Us
+        </h3>
+
+        <div class="flex flex-col gap-4 text-sm text-gray-400">
+
+          <p>
+            <span class="text-purple-400">✉️</span>
+            violetapplestore@example.com
+          </p>
+
+          <p>
+            <span class="text-purple-400">☎️</span>
+            +62 812-0000-0000
+          </p>
+
+          <p>
+            <span class="text-purple-400">⌖</span>
+            Indonesia
+          </p>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="max-w-7xl mx-auto border-t border-purple-300/10 mt-12 pt-6 text-center">
+
+      <p class="text-gray-600 text-xs">
+        © 2026 VIOLET. All Rights Reserved.
+      </p>
+
+      <p class="text-gray-700 text-xs mt-2">
+        Designed with elegance by VIOLET.
+      </p>
+
+    </div>
+
+  </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
+
+</body>
+</html>

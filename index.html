@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIOLET | Home</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['DM Sans', 'sans-serif'],
+            elegant: ['Playfair Display', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background: #0A0710;
+      color: white;
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    .hero {
+      background:
+        radial-gradient(circle at 80% 35%, #7023a755 0%, transparent 35%),
+        linear-gradient(120deg, #08060D, #1D102C 60%, #61358A);
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .phone {
+      width: 190px;
+      height: 370px;
+      border: 7px solid #aaa0b9;
+      border-radius: 38px;
+      background:
+        radial-gradient(circle at 70% 25%, #f0b8ff, transparent 25%),
+        radial-gradient(circle at 30% 70%, #9b4cdb, transparent 35%),
+        linear-gradient(145deg, #d9b8ff, #35105c 65%, #080510);
+      position: relative;
+      box-shadow: 0 0 55px #a83cff55;
+      transform: rotate(-8deg);
+    }
+
+    .phone::before {
+      content: "";
+      position: absolute;
+      width: 70px;
+      height: 19px;
+      background: #080510;
+      border-radius: 20px;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .phone-back {
+      width: 180px;
+      height: 350px;
+      border: 7px solid #8e839d;
+      border-radius: 36px;
+      background: linear-gradient(145deg,#e4d5fa,#8b5ac1,#241035);
+      position: absolute;
+      transform: rotate(9deg);
+      box-shadow: 0 20px 50px #0009;
+    }
+
+    .camera {
+      position: absolute;
+      top: 15px;
+      left: 13px;
+      width: 75px;
+      height: 75px;
+      background: #292330;
+      border-radius: 19px;
+      padding: 8px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+
+    .lens {
+      background: radial-gradient(circle at 35% 30%, #8bc5ff, #080510 65%);
+      border: 3px solid #71677c;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="bg-[#0A0710]/90 border-b border-purple-300/20 sticky top-0 z-50 backdrop-blur-xl">
+    <nav class="max-w-7xl mx-auto px-6 py-5 flex flex-wrap justify-between items-center gap-4">
+
+      <a href="index.html" class="text-2xl font-extrabold text-white">
+         VIOLET<span class="text-purple-400">.</span>
+      </a>
+
+      <div class="flex flex-wrap justify-center gap-5 text-sm text-gray-300">
+        <a href="index.html" class="text-purple-300">Home</a>
+        <a href="products.html" class="hover:text-purple-300">Products</a>
+        <a href="features.html" class="hover:text-purple-300">Features</a>
+        <a href="reviews.html" class="hover:text-purple-300">Reviews</a>
+        <a href="about.html" class="hover:text-purple-300">About</a>
+        <a href="contact.html" class="hover:text-purple-300">Contact</a>
+      </div>
+
+      <a href="products.html"
+        class="px-6 py-3 rounded-full text-sm font-semibold bg-gradient-to-r from-purple-300 to-purple-500 text-black hover:brightness-110 transition">
+        Shop Now <span class="text-white text-lg ml-1">↗</span>
+      </a>
+
+    </nav>
+  </header>
+
+  <!-- HOME / HERO -->
+  <section class="hero relative overflow-hidden">
+
+    <div class="absolute w-96 h-96 bg-purple-500/30 blur-[140px] rounded-full -top-20 right-0"></div>
+
+    <div class="absolute w-72 h-72 bg-fuchsia-500/20 blur-[120px] rounded-full bottom-0 left-0"></div>
+
+    <div class="relative max-w-7xl mx-auto px-6 py-20 md:py-28 grid md:grid-cols-2 items-center gap-12">
+
+      <div>
+
+        <p class="text-purple-300 text-xs tracking-[5px] mb-7">
+          ✧ PREMIUM TECHNOLOGY STORE ✧
+        </p>
+
+        <h1 class="section-title text-6xl md:text-8xl text-white leading-tight">
+          Beyond
+          <span class="block bg-gradient-to-r from-white via-purple-200 to-purple-400 bg-clip-text text-transparent italic">
+            Ordinary.
+          </span>
+        </h1>
+
+        <h2 class="text-2xl font-bold mt-5">
+          The Future Isn't Far Out
+        </h2>
+
+        <p class="text-gray-300 leading-8 mt-6 max-w-md text-sm md:text-base">
+          Experience the beauty of innovation. Discover your favorite Apple devices with premium quality and timeless elegance.
+        </p>
+
+        <a href="products.html"
+          class="inline-block mt-9 px-9 py-4 rounded-full bg-gradient-to-r from-[#E4CEFF] via-[#B98AFF] to-[#9052D8] text-black font-bold text-sm shadow-lg shadow-purple-500/30 hover:scale-105 transition">
+          Explore Collection <span class="text-white text-lg ml-1">↗</span>
+        </a>
+
+        <div class="flex gap-10 mt-14 pt-8 border-t border-white/20">
+
+          <div>
+            <h3 class="text-2xl text-white font-bold">100%</h3>
+            <p class="text-gray-400 text-xs mt-2">Original Product*</p>
+          </div>
+
+          <div>
+            <h3 class="text-2xl text-white font-bold">24/7</h3>
+            <p class="text-gray-400 text-xs mt-2">Customer Support*</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PHONE DISPLAY -->
+      <div class="relative flex justify-center items-center min-h-[420px]">
+
+        <div class="absolute inset-0 bg-purple-400/30 blur-[100px] rounded-full"></div>
+
+        <div class="relative flex items-center justify-center">
+
+          <div class="phone-back">
+            <div class="camera">
+              <div class="lens"></div>
+              <div class="lens"></div>
+              <div class="lens"></div>
+            </div>
+          </div>
+
+          <div class="phone relative z-10"></div>
+
+        </div>
+
+        <div class="absolute bottom-0 left-4 right-4 md:left-10 md:right-10 p-5 rounded-2xl bg-white/10 backdrop-blur-xl border border-white/20">
+
+          <p class="text-purple-200 text-xs tracking-widest">
+            EXCLUSIVE COLLECTION
+          </p>
+
+          <h3 class="text-white font-semibold mt-2">
+            The New Generation ✦
+          </h3>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STORE ADVANTAGES -->
+  <section class="bg-gradient-to-r from-[#241334] via-[#7045A1] to-[#321C49] py-7 px-6">
+
+    <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
+
+      <div>
+        <h3 class="text-white font-semibold">✧ 100% Original</h3>
+        <p class="text-purple-200 text-xs mt-2">
+          Produk asli bergaransi*
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-white font-semibold">◇ Secure Payment</h3>
+        <p class="text-purple-200 text-xs mt-2">
+          Transaksi aman dan terpercaya*
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-white font-semibold">✦ Fast Delivery</h3>
+        <p class="text-purple-200 text-xs mt-2">
+          Pengiriman ke seluruh Indonesia*
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#08060D] border-t border-purple-300/20 pt-14 pb-8 px-6">
+
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <!-- BRAND -->
+      <div>
+        <h2 class="text-2xl font-extrabold text-white">
+           VIOLET<span class="text-purple-400">.</span>
+        </h2>
+
+        <p class="text-gray-400 text-sm leading-7 mt-4 max-w-xs">
+          Premium Apple Store — Beyond Ordinary.
+          Discover innovation and elegance in every device.
+        </p>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div>
+        <h3 class="text-white font-bold text-lg mb-5">
+          Quick Links
+        </h3>
+
+        <div class="flex flex-col gap-3 text-sm text-gray-400">
+          <a href="index.html" class="hover:text-purple-300 transition">Home</a>
+          <a href="products.html" class="hover:text-purple-300 transition">Products</a>
+          <a href="features.html" class="hover:text-purple-300 transition">Features</a>
+          <a href="reviews.html" class="hover:text-purple-300 transition">Reviews</a>
+          <a href="about.html" class="hover:text-purple-300 transition">About</a>
+          <a href="contact.html" class="hover:text-purple-300 transition">Contact</a>
+        </div>
+      </div>
+
+      <!-- CONTACT -->
+      <div>
+        <h3 class="text-white font-bold text-lg mb-5">
+          Contact Us
+        </h3>
+
+        <div class="flex flex-col gap-4 text-sm text-gray-400">
+
+          <p>
+            <span class="text-purple-400">✉️</span>
+            violetapplestore@example.com
+          </p>
+
+          <p>
+            <span class="text-purple-400">☎️</span>
+            +62 812-0000-0000
+          </p>
+
+          <p>
+            <span class="text-purple-400">⌖</span>
+            Indonesia
+          </p>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="max-w-7xl mx-auto border-t border-purple-300/10 mt-12 pt-6 text-center">
+
+      <p class="text-gray-600 text-xs">
+        © 2026 VIOLET. All Rights Reserved.
+      </p>
+
+      <p class="text-gray-700 text-xs mt-2">
+        Designed with elegance by VIOLET.
+      </p>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
